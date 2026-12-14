@@ -125,3 +125,17 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .btn { transition: none; }
 }
 .section, .hero { scroll-margin-top: 76px; }
+
+/* Read-aloud bar on the privacy page */
+.reader { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 0 0 32px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.reader[hidden] { display: none; }
+.reader button { min-height: 38px; padding: 0 16px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--text); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.reader .reader-play { border-color: transparent; background: var(--accent); color: var(--ink); }
+.reader .reader-play::before { content: "▶  "; }
+.reader[data-state="playing"] .reader-play::before { content: "❚❚  "; }
+.reader button[hidden] { display: none; }
+.reader-rate { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: 14px; }
+.reader-rate select { min-height: 34px; padding: 0 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-2); color: var(--text); font: inherit; }
+.reader-status { color: var(--muted); font-size: 13px; }
+.legal .is-reading { border-radius: 8px; background: rgba(41, 171, 226, 0.14); box-shadow: 0 0 0 6px rgba(41, 171, 226, 0.14); color: var(--text); }
+
