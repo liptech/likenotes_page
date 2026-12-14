@@ -38,11 +38,21 @@
 
       <p>O LikeNotes é um aplicativo de notas para computador (Linux e Windows). Esta política explica quais dados o aplicativo usa, onde eles ficam e o que acontece quando você conecta uma conta de nuvem. Em resumo: <strong>suas notas ficam no seu computador e, se você quiser, na sua própria conta de nuvem. A LIPTECH não recebe, não armazena e não vê suas notas.</strong></p>
 
-      <h2>1. Dados armazenados no seu computador</h2>
+      <h2>1. Quem é o responsável pelos seus dados</h2>
+      <p>O LikeNotes é desenvolvido e mantido pela LIPTECH, nome fantasia de:</p>
+      <ul>
+        <li><strong>Razão social:</strong> 50.996.635 FELIPE MENDES GONCALVES (empresário individual)</li>
+        <li><strong>CNPJ:</strong> 50.996.635/0001-69</li>
+        <li><strong>Endereço:</strong> Rua Paulino de Oliveira, 120, Campo Grande, Rio de Janeiro/RJ, CEP 23080-670</li>
+        <li><strong>Canal de privacidade (encarregado):</strong> Felipe Mendes Gonçalves, <a href="mailto:felipemendes@liptech.com.br">felipemendes@liptech.com.br</a></li>
+      </ul>
+      <p>A LIPTECH é a controladora, nos termos da LGPD, apenas dos dados que recebe: as estatísticas e os relatórios de erro opcionais descritos na seção 5. As suas notas e as suas contas de nuvem ficam sob o seu controle.</p>
+
+      <h2>2. Dados armazenados no seu computador</h2>
       <p>Notas, pastas, tags, anexos e preferências (tema, idioma, intervalo de sincronização) são gravados em um banco de dados local, na pasta de dados do aplicativo no seu computador. Você pode ativar uma senha de inicialização para cifrar esse banco com SQLCipher; essa senha não é armazenada em lugar nenhum.</p>
       <p>Tokens de acesso às contas conectadas e chaves de criptografia são guardados no cofre de credenciais do sistema operacional (por exemplo, o Gerenciador de Credenciais do Windows ou o chaveiro do Linux).</p>
 
-      <h2>2. Sincronização opcional com a sua conta</h2>
+      <h2>3. Sincronização opcional com a sua conta</h2>
       <p>A sincronização só acontece se você conectar uma conta. Os dados vão diretamente do seu computador para o provedor escolhido, sem passar por servidores da LIPTECH:</p>
       <ul>
         <li><strong>Google Drive:</strong> o LikeNotes pede apenas a permissão <code>drive.file</code>, que dá acesso somente aos arquivos criados pelo próprio aplicativo. O LikeNotes não consegue ver, ler nem alterar os demais arquivos do seu Google Drive.</li>
@@ -52,10 +62,10 @@
       <p>O conteúdo das notas e dos anexos é cifrado no seu computador antes do envio. Para que seus outros dispositivos consigam abrir as notas, as chaves de criptografia também são guardadas na mesma conta conectada. Por isso, a proteção das notas sincronizadas depende da segurança dessa conta: use uma senha forte e verificação em duas etapas no provedor.</p>
       <p>Ao conectar uma conta, o LikeNotes lê o seu nome e o seu e-mail apenas para mostrar qual conta está conectada. Essas informações ficam somente no seu computador.</p>
 
-      <h2>3. Uso de dados do Google</h2>
+      <h2>4. Uso de dados do Google</h2>
       <p>O uso e a transferência, para qualquer outro aplicativo, das informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. Os dados do Google Drive são usados exclusivamente para sincronizar as suas notas entre os seus dispositivos. Eles não são vendidos, não são usados para publicidade, não são compartilhados com terceiros e não são usados para treinar modelos de inteligência artificial.</p>
 
-      <h2>4. Estatísticas de uso e relatórios de erro (opcionais)</h2>
+      <h2>5. Estatísticas de uso e relatórios de erro (opcionais)</h2>
       <p>A partir da versão 0.8.0, o LikeNotes pergunta no primeiro uso se pode enviar à LIPTECH estatísticas de uso anônimas e relatórios de erro. <strong>Nada é enviado se você não permitir</strong>, e você pode mudar a escolha a qualquer momento em Configurações → Privacidade. Usamos esses dados apenas para corrigir erros e decidir o que melhorar no aplicativo; a base legal é o seu consentimento (LGPD, art. 7º, I).</p>
       <p>Quando permitido, o aplicativo envia:</p>
       <ul>
@@ -68,13 +78,13 @@
       <p><strong>Nunca são enviados:</strong> o conteúdo, os títulos ou os nomes das suas notas, tags, pastas e arquivos; seu e-mail ou nome; tokens, senhas ou chaves; e nenhum dado obtido do Google Drive ou de outra conta conectada.</p>
       <p>Os dados ficam em um servidor da LIPTECH no Brasil. O endereço IP da conexão não é gravado. Eventos são apagados automaticamente após 400 dias, e relatórios de travamento após 180 dias. Como os dados não identificam ninguém, também não é possível localizá-los por pessoa; para que nada mais seja enviado, basta desligar a opção.</p>
 
-      <h2>5. O que a LIPTECH não coleta</h2>
+      <h2>6. O que a LIPTECH não coleta</h2>
       <p>O LikeNotes não tem conta própria, não exige cadastro na LIPTECH e não exibe anúncios. A LIPTECH não tem acesso às suas notas, às suas contas conectadas nem às suas chaves.</p>
 
-      <h2>6. Compartilhamento com terceiros</h2>
+      <h2>7. Compartilhamento com terceiros</h2>
       <p>Os terceiros envolvidos são os provedores de nuvem que você mesmo conectar (Google, GitHub ou Microsoft), que tratam os dados de acordo com as próprias políticas de privacidade. As estatísticas opcionais passam pela rede da Cloudflare, que leva a conexão até o servidor da LIPTECH. A LIPTECH não vende nem compartilha dados pessoais.</p>
 
-      <h2>7. Seus controles</h2>
+      <h2>8. Seus controles</h2>
       <ul>
         <li><strong>Estatísticas e relatórios de erro:</strong> ligue ou desligue em Configurações → Privacidade. Ao desligar, o que ainda não foi enviado é descartado.</li>
         <li><strong>Desconectar uma conta:</strong> em Configurações → Contas conectadas. O LikeNotes apaga o token de acesso do seu computador e para de sincronizar com essa conta.</li>
@@ -85,21 +95,21 @@
       </ul>
       <p>Esses controles atendem aos direitos previstos na Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018). Como os dados ficam sob o seu controle, a maior parte dos pedidos (acesso, correção, exclusão) pode ser feita por você diretamente.</p>
 
-      <h2>8. Crianças</h2>
+      <h2>9. Crianças</h2>
       <p>O LikeNotes não é direcionado a menores de 13 anos e não coleta intencionalmente dados de crianças.</p>
 
-      <h2>9. Alterações nesta política</h2>
+      <h2>10. Alterações nesta política</h2>
       <p>Se esta política mudar, a nova versão será publicada nesta página com a data de vigência atualizada.</p>
 
-      <h2>10. Contato</h2>
-      <p>Dúvidas sobre privacidade: <a href="mailto:contato@liptech.com.br">contato@liptech.com.br</a>.</p>
+      <h2>11. Contato</h2>
+      <p>Dúvidas sobre privacidade: <a href="mailto:felipemendes@liptech.com.br">felipemendes@liptech.com.br</a>.</p>
     </main>
 
     <footer class="foot">
       <div class="wrap foot-inner">
         <img src="assets/likenotes-brand-logo.png" alt="LipTech LikeNotes" width="120" height="45">
-        <nav aria-label="Links"><a href="./">Início</a><a href="mailto:contato@liptech.com.br">Contato</a></nav>
-        <small>© 2026 LIPTECH</small>
+        <nav aria-label="Links"><a href="./">Início</a><a href="mailto:felipemendes@liptech.com.br">Contato</a></nav>
+        <small>© 2026 LIPTECH · 50.996.635 Felipe Mendes Gonçalves · CNPJ 50.996.635/0001-69 · Rio de Janeiro/RJ</small>
       </div>
     </footer>
     <script src="reader.js"></script>
